@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* index.css */
+body.theme-blue {
+  --primary-color: #3B82F6;
+}
+body.theme-green {
+  --primary-color: #10B981;
+}
+body.theme-indigo {
+  --primary-color: #6366F1;
+}
+body.theme-pink {
+  --primary-color: #EC4899;
+}
+body.theme-violet {
+  --primary-color: #8B5CF6;
+}
+body.theme-orange {
+  --primary-color: #F97316;
+}
+
+/* Fade hover using brightness */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+  transition: background-color 0.3s, filter 0.3s;
+}
+
+.btn-primary:hover {
+  filter: brightness(90%);
+}
+
+/* Optional Outline Button Style */
+.btn-outline-primary {
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  background-color: transparent;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.text-primary {
+  color: var(--primary-color);
+}
+.bg-primary {
+  background-color: var(--primary-color);
+}
+.border-primary {
+  border-color: var(--primary-color);
+}
+.hover-bg-primary:hover {
+  background-color: var(--primary-color);
+}

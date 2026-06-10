@@ -1,0 +1,86 @@
+/* Base layout */
+.pdf-editor-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+.dark .pdf-editor-container {
+  background: #1e293b; /* slate-800 */
+  color: #f1f5f9;       /* slate-100 */
+}
+
+/* Toolbar */
+.pdf-toolbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+.dark .pdf-toolbar {
+  background-color: #1f2937; /* slate-900 */
+  border-bottom: 1px solid #374151; /* slate-700 */
+}
+
+/* PDF viewer */
+.pdf-viewer {
+  background: #e5e7eb;
+}
+.dark .pdf-viewer {
+  background: #111827; /* slate-900 */
+}
+
+/* Sidebar */
+.pdf-tools-panel {
+  background-color: #fdfdfd;
+  border-left: 1px solid #ddd;
+}
+.dark .pdf-tools-panel {
+  background-color: #1e293b;
+  border-left: 1px solid #374151;
+}
+
+/* Tool block */
+.pdf-tool {
+  background: #ffffff;
+  border: 1px solid #ddd;
+}
+.dark .pdf-tool {
+  background: #334155; /* slate-700 */
+  border-color: #475569; /* slate-600 */
+  color: #f8fafc;
+}
+
+/* Overlay text */
+.pdf-text-overlay {
+  color: #222;
+}
+.dark .pdf-text-overlay {
+  color: #f9fafb;
+}
+
+/* Buttons */
+.pdf-tool button {
+  background: #3b82f6;
+}
+.pdf-tool button:hover {
+  background: #2563eb;
+}
+.dark .pdf-tool button {
+  background: #2563eb;
+}
+.dark .pdf-tool button:hover {
+  background: #1d4ed8;
+}
+
+/* Inputs */
+.pdf-tool input[type="color"],
+.pdf-tool input[type="text"] {
+  background: #fff;
+  color: #000;
+}
+.dark .pdf-tool input[type="color"],
+.dark .pdf-tool input[type="text"] {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+}
